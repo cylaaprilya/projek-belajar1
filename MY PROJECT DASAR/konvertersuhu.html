@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Konverter Suhu</title>
+</head>
+<body>
+  <h2>Konversi Suhu</h2>
+  <input type="number" id="celsius" placeholder="Suhu dalam Celsius" />
+  <button onclick="konversi()">Konversi</button>
+  <p>Hasil: <span id="hasil">0</span> °F</p>
+
+  <script>
+    function konversi() {
+      const c = parseFloat(document.getElementById("celsius").value);
+      const f = (c * 9/5) + 32;
+      document.getElementById("hasil").innerText = f.toFixed(2);
+    }
+  </script>
+</body>
+</html>

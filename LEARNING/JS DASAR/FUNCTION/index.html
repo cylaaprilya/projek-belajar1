@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>function</title>
+</head>
+<body>
+    <h3>FUNCTION DECLARATION</h3>
+    <p id="dec"></p><br>
+    <h3>FUNCTION EXPRESSION</h3>
+    <p id="ex"></p>
+    <h3>PENJUMLAHAN 2 KUBUS</h3>
+    <p id="total"></p>
+    <h3>2 FUNCTION</h3>
+    <p class="func"></p>
+    <h3>VARIABEL ARGUMENTS</h3>
+    <p class="arguments"></p>
+    <p class="nama"></p>
+    <h3>REFACTORING</h3>
+    <p class="me"></p>
+    <script src="script.js"></script>
+    <script>
+     const cekNilai = (nilai) => {
+  if (nilai >= 90) {
+    return "Nilai kamu A (Luar Biasa!)";
+  } else if (nilai >= 80) {
+    return "Nilai kamu B (Bagus)";
+  } else if (nilai >= 70) {
+    return "Nilai kamu C (Cukup)";
+  } else if (nilai >= 60) {
+    return "Nilai kamu D (Perlu usaha lebih)";
+  } else {
+    return "Nilai kamu E (Belajar lagi ya!)";
+  }
+}
+
+let inputNilai = prompt("Masukkan nilai ujianmu:");
+inputNilai = parseInt(inputNilai); // biar dari string jadi number
+
+let hasil = cekNilai(inputNilai);
+alert(hasil);
+
+
+        const jumlahSemua = (...angka) => angka.reduce((total, nilai) => total + nilai, 0); //ini tuh biar dimulai dari 0 ya buat penjumlahannya oghey
+        console.log(jumlahSemua(1, 2, 3, 4, 5)); 
+ 
+        const kurangSemua = (...angka) => angka.reduce((total, nilai) => total - nilai);
+        console.log(kurangSemua(8, 6, 4, 3))
+
+        const kaliSemua = (...angka) => angka.reduce((total, nilai) => total * nilai);
+        console.log(kaliSemua(2, 3))
+
+        const bagiSemua = (...angka) => angka.reduce((total, nilai) => total / nilai);
+        console.log(bagiSemua(8, 4, 2))
+    </script>
+</body>
+</html>

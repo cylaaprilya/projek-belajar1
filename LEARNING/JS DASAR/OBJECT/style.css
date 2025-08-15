@@ -1,0 +1,44 @@
+/* Mengatur gaya umum halaman */
+body {
+  font-family: Arial, sans-serif; /* Mengatur jenis huruf */
+  background-color: #f5f5f5; /* Memberikan warna latar belakang abu muda */
+  color: #333; /* Warna teks abu gelap */
+  margin: 0; /* Menghilangkan jarak luar default */
+  padding: 20px; /* Memberikan jarak dalam halaman */
+}
+
+/* Gaya untuk judul */
+h1 {
+  text-align: center; /* Judul berada di tengah */
+  color: #2c3e50; /* Warna biru tua */
+}
+
+/* Container untuk setiap buku */
+.book-card {
+  background-color: white; /* Latar belakang putih */
+  border: 1px solid #ccc; /* Garis abu tipis */
+  border-radius: 8px; /* Membuat sudut membulat */
+  padding: 15px; /* Jarak dalam */
+  margin: 10px auto; /* Jarak antar kartu */
+  max-width: 400px; /* Lebar maksimal */
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1); /* Bayangan lembut */
+}
+
+/* Gaya untuk judul buku */
+.book-title {
+  font-size: 18px; /* Ukuran huruf lebih besar */
+  font-weight: bold; /* Tebal */
+  color: #34495e; /* Biru keabu-abuan */
+}
+
+/* Gaya untuk penulis */
+.book-author {
+  font-size: 14px;
+  color: #555; /* Abu sedang */
+}
+
+/* Gaya untuk tahun terbit */
+.book-year {
+  font-size: 12px;
+  color: #888; /* Abu muda */
+}

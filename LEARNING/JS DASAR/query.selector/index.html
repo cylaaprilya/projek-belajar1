@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>querySelector Example</title>
+</head>
+<body>
+    <div id="myId" class="myClass" data-role="button">
+        <p>This is a paragraph with ID and class.</p>
+    </div>
+    <div class="container">
+        <p>Paragraph inside container.</p>
+    </div>
+
+    <script>
+        // Memilih berdasarkan ID
+        let elementById = document.querySelector("#myId");
+        console.log(elementById);  // Output: <div id="myId" class="myClass" data-role="button">...</div>
+
+        // Memilih berdasarkan Class
+        let elementByClass = document.querySelector(".myClass");
+        console.log(elementByClass);  // Output: <div id="myId" class="myClass" data-role="button">...</div>
+
+        // Memilih berdasarkan Atribut
+        let elementByAttribute = document.querySelector('[data-role="button"]');
+        console.log(elementByAttribute);  // Output: <div id="myId" class="myClass" data-role="button">...</div>
+
+        // Memilih berdasarkan Tag
+        let elementByTag = document.querySelector("p");
+        console.log(elementByTag);  // Output: <p>This is a paragraph with ID and class.</p>
+
+        // Memilih berdasarkan Kombinasi Selektor
+        let elementByCombo = document.querySelector("#myId.myClass");
+        console.log(elementByCombo);  // Output: <div id="myId" class="myClass" data-role="button">...</div>
+
+        // Memilih berdasarkan Kombinasi Selektor (tag dalam class)
+        let elementCombo2 = document.querySelector("div.container p");
+        console.log(elementCombo2);  // Output: <p>Paragraph inside container.</p>
+    </script>
+</body>
+</html>

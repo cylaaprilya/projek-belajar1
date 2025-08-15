@@ -1,0 +1,36 @@
+/* Mengatur tampilan body (latar belakang & font) */
+body {
+  font-family: Arial;
+  background-color: #f9f9f9;
+  text-align: center;
+  padding: 40px;
+}
+
+/* Gaya kartu (card) putih di tengah layar */
+.card {
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  max-width: 400px;
+  margin: auto;
+}
+
+/* Gaya tombol */
+button {
+
+  margin-top: 20px;
+  padding: 10px 20px;
+  border: none;
+  background-color: #4CAF50;
+  color: white;
+  font-size: 16px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* Gaya tulisan sapaan */
+#sapa {
+  margin-top: 20px;
+  color: #333;
+}
